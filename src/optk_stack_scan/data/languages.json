@@ -1,0 +1,572 @@
+{
+  "schema": 1,
+  "languages": [
+    {
+      "id": "python", "name": "Python", "family": "general-purpose", "aliases": ["py", "cpython"],
+      "extensions": [".py", ".pyi", ".pyw"], "filenames": [],
+      "manifests": ["pyproject.toml", "requirements.txt", "setup.py", "Pipfile", "poetry.lock", "uv.lock"],
+      "tools": ["python", "python3"], "package_managers": ["pip", "uv", "poetry", "conda"]
+    },
+    {
+      "id": "javascript", "name": "JavaScript", "family": "web", "aliases": ["js", "ecmascript", "nodejs"],
+      "extensions": [".js", ".jsx", ".mjs", ".cjs"], "filenames": [],
+      "manifests": ["package.json", "package-lock.json", "pnpm-lock.yaml", "yarn.lock", "bun.lockb"],
+      "tools": ["node", "bun", "deno"], "package_managers": ["npm", "pnpm", "yarn", "bun"]
+    },
+    {
+      "id": "typescript", "name": "TypeScript", "family": "web", "aliases": ["ts"],
+      "extensions": [".ts", ".tsx", ".mts", ".cts"], "filenames": [],
+      "manifests": ["tsconfig.json", "deno.json", "deno.jsonc"],
+      "tools": ["tsc", "node", "deno", "bun"], "package_managers": ["npm", "pnpm", "yarn", "bun"]
+    },
+    {
+      "id": "java", "name": "Java", "family": "managed", "aliases": ["jvm-java"],
+      "extensions": [".java"], "filenames": [], "manifests": ["pom.xml", "build.gradle", "settings.gradle"],
+      "tools": ["java", "javac"], "package_managers": ["maven", "gradle"]
+    },
+    {
+      "id": "kotlin", "name": "Kotlin", "family": "managed", "aliases": ["kt"],
+      "extensions": [".kt", ".kts"], "filenames": [], "manifests": ["build.gradle.kts", "settings.gradle.kts"],
+      "tools": ["kotlinc", "java"], "package_managers": ["gradle", "maven"]
+    },
+    {
+      "id": "swift", "name": "Swift", "family": "systems", "aliases": ["swiftlang"],
+      "extensions": [".swift"], "filenames": [], "manifests": ["Package.swift", "Package.resolved"],
+      "tools": ["swift", "xcodebuild"], "package_managers": ["swift-package-manager", "cocoapods"]
+    },
+    {
+      "id": "objective-c", "name": "Objective-C and Objective-C++", "family": "systems", "aliases": ["objc"],
+      "extensions": [".m", ".mm"], "filenames": [], "manifests": ["Podfile"],
+      "tools": ["clang", "xcodebuild"], "package_managers": ["cocoapods"]
+    },
+    {
+      "id": "c", "name": "C", "family": "systems", "aliases": ["ansi-c", "iso-c"],
+      "extensions": [".c", ".h"], "filenames": [], "manifests": [],
+      "tools": ["cc", "gcc", "clang"], "package_managers": ["conan", "vcpkg"]
+    },
+    {
+      "id": "cpp", "name": "C++", "family": "systems", "aliases": ["cpp", "cxx"],
+      "extensions": [".cc", ".cpp", ".cxx", ".hpp", ".hh", ".hxx", ".ixx", ".cppm"], "filenames": [],
+      "manifests": ["conanfile.py", "conanfile.txt", "vcpkg.json"],
+      "tools": ["c++", "g++", "clang++"], "package_managers": ["conan", "vcpkg"]
+    },
+    {
+      "id": "csharp", "name": "C#", "family": "managed", "aliases": ["cs", "dotnet-csharp"],
+      "extensions": [".cs", ".csx"], "filenames": [], "manifests": ["global.json", "packages.lock.json"],
+      "tools": ["dotnet", "csc"], "package_managers": ["nuget"]
+    },
+    {
+      "id": "go", "name": "Go", "family": "systems", "aliases": ["golang"],
+      "extensions": [".go"], "filenames": [], "manifests": ["go.mod", "go.sum", "go.work"],
+      "tools": ["go"], "package_managers": ["go-modules"]
+    },
+    {
+      "id": "rust", "name": "Rust", "family": "systems", "aliases": ["rustlang"],
+      "extensions": [".rs"], "filenames": [], "manifests": ["Cargo.toml", "Cargo.lock"],
+      "tools": ["rustc", "cargo"], "package_managers": ["cargo"]
+    },
+    {
+      "id": "php", "name": "PHP", "family": "web", "aliases": ["php8"],
+      "extensions": [".php", ".phtml", ".blade.php"], "filenames": [], "manifests": ["composer.json", "composer.lock"],
+      "tools": ["php"], "package_managers": ["composer"]
+    },
+    {
+      "id": "ruby", "name": "Ruby", "family": "general-purpose", "aliases": ["rb"],
+      "extensions": [".rb", ".rake", ".gemspec"], "filenames": ["Gemfile", "Rakefile"],
+      "manifests": ["Gemfile.lock"], "tools": ["ruby"], "package_managers": ["bundler", "rubygems"]
+    },
+    {
+      "id": "dart", "name": "Dart", "family": "mobile", "aliases": ["dartlang"],
+      "extensions": [".dart"], "filenames": [], "manifests": ["pubspec.yaml", "pubspec.lock"],
+      "tools": ["dart", "flutter"], "package_managers": ["pub"]
+    },
+    {
+      "id": "scala", "name": "Scala", "family": "managed", "aliases": ["scala3"],
+      "extensions": [".scala", ".sc"], "filenames": ["build.sbt"], "manifests": ["build.sbt"],
+      "tools": ["scala", "scalac", "sbt"], "package_managers": ["sbt", "mill"]
+    },
+    {
+      "id": "groovy", "name": "Groovy", "family": "managed", "aliases": ["apache-groovy"],
+      "extensions": [".groovy", ".gvy", ".gy", ".gsh", ".gradle"], "filenames": [], "manifests": ["build.gradle", "settings.gradle"],
+      "tools": ["groovy", "gradle"], "package_managers": ["gradle", "maven"]
+    },
+    {
+      "id": "r", "name": "R", "family": "scientific", "aliases": ["r-lang", "rstats"],
+      "extensions": [".r", ".rmd", ".qmd"], "filenames": [], "manifests": ["DESCRIPTION", "renv.lock"],
+      "tools": ["R", "Rscript"], "package_managers": ["cran", "renv"]
+    },
+    {
+      "id": "julia", "name": "Julia", "family": "scientific", "aliases": ["julialang"],
+      "extensions": [".jl"], "filenames": [], "manifests": ["Project.toml", "Manifest.toml"],
+      "tools": ["julia"], "package_managers": ["pkg"]
+    },
+    {
+      "id": "matlab", "name": "MATLAB and Octave", "family": "scientific", "aliases": ["octave"],
+      "extensions": [".m", ".mlx", ".mlapp"], "filenames": [], "manifests": [],
+      "tools": ["matlab", "octave"], "package_managers": []
+    },
+    {
+      "id": "bash", "name": "Bash and POSIX shell", "family": "shell", "aliases": ["sh", "shell", "posix-shell"],
+      "extensions": [".sh", ".bash"], "filenames": [".bashrc", ".bash_profile", ".profile"], "manifests": [],
+      "tools": ["bash", "sh"], "package_managers": []
+    },
+    {
+      "id": "zsh", "name": "Z shell", "family": "shell", "aliases": ["z-shell"],
+      "extensions": [".zsh"], "filenames": [".zshrc", ".zprofile"], "manifests": [],
+      "tools": ["zsh"], "package_managers": []
+    },
+    {
+      "id": "powershell", "name": "PowerShell", "family": "shell", "aliases": ["pwsh", "windows-powershell"],
+      "extensions": [".ps1", ".psm1", ".psd1"], "filenames": [], "manifests": [],
+      "tools": ["pwsh", "powershell"], "package_managers": ["powershell-gallery"]
+    },
+    {
+      "id": "batch", "name": "Windows Batch", "family": "shell", "aliases": ["batchfile", "cmd-script"],
+      "extensions": [".bat", ".cmd"], "filenames": [], "manifests": [],
+      "tools": ["cmd"], "package_managers": []
+    },
+    {
+      "id": "fish", "name": "Fish shell", "family": "shell", "aliases": ["friendly-interactive-shell"],
+      "extensions": [".fish"], "filenames": [], "manifests": [], "tools": ["fish"], "package_managers": []
+    },
+    {
+      "id": "sql", "name": "SQL", "family": "data", "aliases": ["structured-query-language", "plsql", "tsql"],
+      "extensions": [".sql", ".psql", ".ddl", ".dml"], "filenames": [], "manifests": ["schema.sql"],
+      "tools": ["psql", "mysql", "sqlite3", "sqlcmd"], "package_managers": []
+    },
+    {
+      "id": "html", "name": "HTML", "family": "markup", "aliases": ["html5"],
+      "extensions": [".html", ".htm", ".xhtml"], "filenames": [], "manifests": [],
+      "tools": [], "package_managers": []
+    },
+    {
+      "id": "css", "name": "CSS", "family": "web", "aliases": ["css3"],
+      "extensions": [".css"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "sass", "name": "Sass and SCSS", "family": "web", "aliases": ["scss"],
+      "extensions": [".sass", ".scss"], "filenames": [], "manifests": [], "tools": ["sass"], "package_managers": ["npm"]
+    },
+    {
+      "id": "elixir", "name": "Elixir", "family": "functional", "aliases": ["elixir-lang"],
+      "extensions": [".ex", ".exs"], "filenames": ["mix.exs"], "manifests": ["mix.exs", "mix.lock"],
+      "tools": ["elixir", "mix"], "package_managers": ["hex"]
+    },
+    {
+      "id": "erlang", "name": "Erlang", "family": "functional", "aliases": ["erlang-otp"],
+      "extensions": [".erl", ".hrl", ".escript"], "filenames": ["rebar.config"], "manifests": ["rebar.config", "rebar.lock"],
+      "tools": ["erl", "erlc", "rebar3"], "package_managers": ["hex", "rebar3"]
+    },
+    {
+      "id": "haskell", "name": "Haskell", "family": "functional", "aliases": ["hs"],
+      "extensions": [".hs", ".lhs"], "filenames": ["stack.yaml"], "manifests": ["cabal.project", "stack.yaml", "package.yaml"],
+      "tools": ["ghc", "cabal", "stack"], "package_managers": ["cabal", "stack"]
+    },
+    {
+      "id": "lua", "name": "Lua", "family": "general-purpose", "aliases": ["lua-lang"],
+      "extensions": [".lua"], "filenames": [], "manifests": ["rockspec"], "tools": ["lua", "luajit"], "package_managers": ["luarocks"]
+    },
+    {
+      "id": "perl", "name": "Perl", "family": "general-purpose", "aliases": ["perl5"],
+      "extensions": [".pl", ".pm", ".t"], "filenames": ["Makefile.PL", "Build.PL"], "manifests": ["cpanfile", "META.json"],
+      "tools": ["perl"], "package_managers": ["cpan", "cpanm"]
+    },
+    {
+      "id": "clojure", "name": "Clojure", "family": "functional", "aliases": ["clj"],
+      "extensions": [".clj", ".cljs", ".cljc", ".edn"], "filenames": ["project.clj"], "manifests": ["deps.edn", "project.clj"],
+      "tools": ["clojure", "lein"], "package_managers": ["tools-deps", "leiningen"]
+    },
+    {
+      "id": "fsharp", "name": "F#", "family": "functional", "aliases": ["fs", "dotnet-fsharp"],
+      "extensions": [".fs", ".fsi", ".fsx"], "filenames": [], "manifests": [],
+      "tools": ["dotnet", "fsi"], "package_managers": ["nuget"]
+    },
+    {
+      "id": "visual-basic", "name": "Visual Basic .NET", "family": "managed", "aliases": ["vb", "vbnet"],
+      "extensions": [".vb", ".vbs"], "filenames": [], "manifests": [],
+      "tools": ["dotnet", "vbc"], "package_managers": ["nuget"]
+    },
+    {
+      "id": "assembly", "name": "Assembly", "family": "systems", "aliases": ["asm", "assembler"],
+      "extensions": [".asm", ".s", ".inc"], "filenames": [], "manifests": [],
+      "tools": ["nasm", "as"], "package_managers": []
+    },
+    {
+      "id": "solidity", "name": "Solidity", "family": "blockchain", "aliases": ["sol"],
+      "extensions": [".sol"], "filenames": [], "manifests": ["foundry.toml", "hardhat.config.js", "hardhat.config.ts"],
+      "tools": ["solc", "forge", "npx"], "package_managers": ["npm", "foundry"]
+    },
+    {
+      "id": "move", "name": "Move", "family": "blockchain", "aliases": ["move-lang"],
+      "extensions": [".move"], "filenames": [], "manifests": ["Move.toml", "Move.lock"],
+      "tools": ["move", "sui", "aptos"], "package_managers": []
+    },
+    {
+      "id": "zig", "name": "Zig", "family": "systems", "aliases": ["ziglang"],
+      "extensions": [".zig", ".zon"], "filenames": ["build.zig"], "manifests": ["build.zig", "build.zig.zon"],
+      "tools": ["zig"], "package_managers": ["zig-package-manager"]
+    },
+    {
+      "id": "nim", "name": "Nim", "family": "systems", "aliases": ["nim-lang"],
+      "extensions": [".nim", ".nims", ".nimble"], "filenames": [], "manifests": [],
+      "tools": ["nim", "nimble"], "package_managers": ["nimble"]
+    },
+    {
+      "id": "crystal", "name": "Crystal", "family": "systems", "aliases": ["crystal-lang"],
+      "extensions": [".cr"], "filenames": [], "manifests": ["shard.yml", "shard.lock"],
+      "tools": ["crystal"], "package_managers": ["shards"]
+    },
+    {
+      "id": "ocaml", "name": "OCaml", "family": "functional", "aliases": ["objective-caml"],
+      "extensions": [".ml", ".mli", ".mll", ".mly"], "filenames": ["dune-project"], "manifests": ["dune-project", "opam"],
+      "tools": ["ocaml", "dune"], "package_managers": ["opam"]
+    },
+    {
+      "id": "rescript", "name": "ReScript", "family": "functional", "aliases": ["reasonml", "reason"],
+      "extensions": [".res", ".resi", ".re", ".rei"], "filenames": [], "manifests": ["rescript.json", "bsconfig.json"],
+      "tools": ["rescript"], "package_managers": ["npm"]
+    },
+    {
+      "id": "fortran", "name": "Fortran", "family": "scientific", "aliases": ["fortran90"],
+      "extensions": [".f", ".for", ".f77", ".f90", ".f95", ".f03", ".f08"], "filenames": [], "manifests": ["fpm.toml"],
+      "tools": ["gfortran", "ifort", "flang"], "package_managers": ["fpm"]
+    },
+    {
+      "id": "cobol", "name": "COBOL", "family": "legacy", "aliases": ["gnu-cobol"],
+      "extensions": [".cob", ".cbl", ".cpy"], "filenames": [], "manifests": [],
+      "tools": ["cobc"], "package_managers": []
+    },
+    {
+      "id": "ada", "name": "Ada", "family": "systems", "aliases": ["ada-lang"],
+      "extensions": [".adb", ".ads", ".ada"], "filenames": [], "manifests": ["alire.toml"],
+      "tools": ["gnat", "alr"], "package_managers": ["alire"]
+    },
+    {
+      "id": "pascal", "name": "Pascal and Delphi", "family": "legacy", "aliases": ["delphi", "object-pascal"],
+      "extensions": [".pas", ".pp", ".dpr", ".dpk", ".lpr"], "filenames": [], "manifests": [],
+      "tools": ["fpc"], "package_managers": []
+    },
+    {
+      "id": "prolog", "name": "Prolog", "family": "logic", "aliases": ["swi-prolog"],
+      "extensions": [".pl", ".pro", ".prolog"], "filenames": [], "manifests": [],
+      "tools": ["swipl"], "package_managers": ["pack"]
+    },
+    {
+      "id": "common-lisp", "name": "Common Lisp", "family": "functional", "aliases": ["lisp", "clisp"],
+      "extensions": [".lisp", ".lsp", ".cl", ".asd"], "filenames": [], "manifests": [],
+      "tools": ["sbcl", "clisp"], "package_managers": ["quicklisp"]
+    },
+    {
+      "id": "scheme", "name": "Scheme", "family": "functional", "aliases": ["r7rs"],
+      "extensions": [".scm", ".ss"], "filenames": [], "manifests": [],
+      "tools": ["guile", "scheme"], "package_managers": []
+    },
+    {
+      "id": "racket", "name": "Racket", "family": "functional", "aliases": ["racket-lang"],
+      "extensions": [".rkt", ".rktd", ".rktl"], "filenames": [], "manifests": [],
+      "tools": ["racket", "raco"], "package_managers": ["raco"]
+    },
+    {
+      "id": "tcl", "name": "Tcl", "family": "general-purpose", "aliases": ["tool-command-language"],
+      "extensions": [".tcl", ".tm"], "filenames": [], "manifests": [],
+      "tools": ["tclsh"], "package_managers": ["teapot"]
+    },
+    {
+      "id": "apex", "name": "Apex", "family": "enterprise", "aliases": ["salesforce-apex"],
+      "extensions": [".cls", ".trigger"], "filenames": [], "manifests": ["sfdx-project.json"],
+      "tools": ["sf"], "package_managers": []
+    },
+    {
+      "id": "abap", "name": "ABAP", "family": "enterprise", "aliases": ["sap-abap"],
+      "extensions": [".abap"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "d", "name": "D", "family": "systems", "aliases": ["dlang"],
+      "extensions": [".d", ".di"], "filenames": [], "manifests": ["dub.json", "dub.sdl", "dub.selections.json"],
+      "tools": ["dmd", "ldc2", "dub"], "package_managers": ["dub"]
+    },
+    {
+      "id": "v", "name": "V", "family": "systems", "aliases": ["vlang"],
+      "extensions": [".v", ".vsh"], "filenames": [], "manifests": ["v.mod"],
+      "tools": ["v"], "package_managers": ["vpm"]
+    },
+    {
+      "id": "q-kdb", "name": "Q and kdb+", "family": "data", "aliases": ["q", "kdb", "kdbplus"],
+      "extensions": [".q"], "filenames": [], "manifests": [], "tools": ["q"], "package_managers": []
+    },
+    {
+      "id": "gdscript", "name": "GDScript", "family": "game", "aliases": ["godot-script"],
+      "extensions": [".gd"], "filenames": [], "manifests": ["project.godot"],
+      "tools": ["godot"], "package_managers": []
+    },
+    {
+      "id": "glsl", "name": "GLSL", "family": "gpu", "aliases": ["opengl-shading-language"],
+      "extensions": [".glsl", ".vert", ".frag", ".geom", ".tesc", ".tese", ".comp"], "filenames": [], "manifests": [],
+      "tools": ["glslc", "glslangValidator"], "package_managers": []
+    },
+    {
+      "id": "hlsl", "name": "HLSL", "family": "gpu", "aliases": ["high-level-shader-language"],
+      "extensions": [".hlsl", ".fx", ".fxh"], "filenames": [], "manifests": [],
+      "tools": ["dxc", "fxc"], "package_managers": []
+    },
+    {
+      "id": "wgsl", "name": "WGSL", "family": "gpu", "aliases": ["webgpu-shading-language"],
+      "extensions": [".wgsl"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "cuda", "name": "CUDA", "family": "gpu", "aliases": ["nvidia-cuda"],
+      "extensions": [".cu", ".cuh"], "filenames": [], "manifests": [], "tools": ["nvcc"], "package_managers": []
+    },
+    {
+      "id": "opencl", "name": "OpenCL C", "family": "gpu", "aliases": ["opencl-c"],
+      "extensions": [".cl"], "filenames": [], "manifests": [], "tools": ["clang"], "package_managers": []
+    },
+    {
+      "id": "webassembly", "name": "WebAssembly text", "family": "systems", "aliases": ["wasm", "wat"],
+      "extensions": [".wat", ".wast"], "filenames": [], "manifests": [], "tools": ["wat2wasm", "wasmtime"], "package_managers": []
+    },
+    {
+      "id": "mojo", "name": "Mojo", "family": "systems", "aliases": ["mojo-lang"],
+      "extensions": [".mojo", ".🔥"], "filenames": [], "manifests": [], "tools": ["mojo"], "package_managers": ["magic"]
+    },
+    {
+      "id": "hack", "name": "Hack", "family": "web", "aliases": ["hhvm-hack"],
+      "extensions": [".hack", ".hh", ".hhi"], "filenames": [".hhconfig"], "manifests": [],
+      "tools": ["hhvm", "hh_client"], "package_managers": ["composer"]
+    },
+    {
+      "id": "elm", "name": "Elm", "family": "functional", "aliases": ["elm-lang"],
+      "extensions": [".elm"], "filenames": [], "manifests": ["elm.json"], "tools": ["elm"], "package_managers": ["elm"]
+    },
+    {
+      "id": "purescript", "name": "PureScript", "family": "functional", "aliases": ["purs"],
+      "extensions": [".purs"], "filenames": [], "manifests": ["spago.yaml", "spago.dhall"],
+      "tools": ["purs", "spago"], "package_managers": ["spago"]
+    },
+    {
+      "id": "coffeescript", "name": "CoffeeScript", "family": "web", "aliases": ["coffee"],
+      "extensions": [".coffee", ".litcoffee"], "filenames": ["Cakefile"], "manifests": [],
+      "tools": ["coffee"], "package_managers": ["npm"]
+    },
+    {
+      "id": "vala", "name": "Vala", "family": "systems", "aliases": ["vala-lang"],
+      "extensions": [".vala", ".vapi"], "filenames": [], "manifests": [], "tools": ["valac"], "package_managers": []
+    },
+    {
+      "id": "smalltalk", "name": "Smalltalk", "family": "object-oriented", "aliases": ["pharo", "squeak"],
+      "extensions": [".st"], "filenames": [], "manifests": [], "tools": ["pharo"], "package_managers": ["metacello"]
+    },
+    {
+      "id": "scratch", "name": "Scratch", "family": "visual", "aliases": ["scratch3"],
+      "extensions": [".sb3", ".sb2"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "sas", "name": "SAS", "family": "data", "aliases": ["sas-language"],
+      "extensions": [".sas"], "filenames": [], "manifests": [], "tools": ["sas"], "package_managers": []
+    },
+    {
+      "id": "stata", "name": "Stata", "family": "data", "aliases": ["stata-do"],
+      "extensions": [".do", ".ado", ".mata"], "filenames": [], "manifests": [], "tools": ["stata"], "package_managers": []
+    },
+    {
+      "id": "spss", "name": "SPSS Syntax", "family": "data", "aliases": ["spss-syntax"],
+      "extensions": [".sps"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "wolfram", "name": "Wolfram Language", "family": "scientific", "aliases": ["mathematica", "wolfram-language"],
+      "extensions": [".wl", ".wls", ".nb"], "filenames": [], "manifests": [], "tools": ["wolframscript"], "package_managers": []
+    },
+    {
+      "id": "mql", "name": "MQL4 and MQL5", "family": "domain-specific", "aliases": ["mql4", "mql5"],
+      "extensions": [".mq4", ".mq5", ".mqh"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "pine-script", "name": "Pine Script", "family": "domain-specific", "aliases": ["tradingview-pine"],
+      "extensions": [".pine"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "jsonnet", "name": "Jsonnet", "family": "configuration", "aliases": ["json-template"],
+      "extensions": [".jsonnet", ".libsonnet"], "filenames": [], "manifests": [], "tools": ["jsonnet"], "package_managers": []
+    },
+    {
+      "id": "nix", "name": "Nix", "family": "configuration", "aliases": ["nix-language"],
+      "extensions": [".nix"], "filenames": [], "manifests": ["flake.nix", "flake.lock"],
+      "tools": ["nix"], "package_managers": ["nix"]
+    },
+    {
+      "id": "hcl", "name": "HCL", "family": "configuration", "aliases": ["hashicorp-configuration-language", "terraform-language"],
+      "extensions": [".hcl", ".tf", ".tfvars"], "filenames": [], "manifests": [".terraform.lock.hcl"],
+      "tools": ["terraform", "tofu"], "package_managers": ["terraform-registry"]
+    },
+    {
+      "id": "bicep", "name": "Bicep", "family": "configuration", "aliases": ["azure-bicep"],
+      "extensions": [".bicep", ".bicepparam"], "filenames": [], "manifests": [],
+      "tools": ["az", "bicep"], "package_managers": ["bicep-registry"]
+    },
+    {
+      "id": "cue", "name": "CUE", "family": "configuration", "aliases": ["cue-lang"],
+      "extensions": [".cue"], "filenames": [], "manifests": ["cue.mod"], "tools": ["cue"], "package_managers": ["cue-modules"]
+    },
+    {
+      "id": "dhall", "name": "Dhall", "family": "configuration", "aliases": ["dhall-lang"],
+      "extensions": [".dhall"], "filenames": [], "manifests": [], "tools": ["dhall"], "package_managers": []
+    },
+    {
+      "id": "cmake", "name": "CMake", "family": "build", "aliases": ["cmake-language"],
+      "extensions": [".cmake"], "filenames": ["CMakeLists.txt"], "manifests": ["CMakePresets.json", "CMakeUserPresets.json"],
+      "tools": ["cmake"], "package_managers": []
+    },
+    {
+      "id": "make", "name": "Make", "family": "build", "aliases": ["makefile", "gnu-make"],
+      "extensions": [".mk", ".mak"], "filenames": ["Makefile", "GNUmakefile"], "manifests": [],
+      "tools": ["make", "gmake"], "package_managers": []
+    },
+    {
+      "id": "protobuf", "name": "Protocol Buffers", "family": "data", "aliases": ["proto", "protobuf-schema"],
+      "extensions": [".proto"], "filenames": [], "manifests": ["buf.yaml", "buf.gen.yaml", "buf.lock"],
+      "tools": ["protoc", "buf"], "package_managers": []
+    },
+    {
+      "id": "graphql", "name": "GraphQL", "family": "data", "aliases": ["gql"],
+      "extensions": [".graphql", ".gql", ".graphqls"], "filenames": [], "manifests": [],
+      "tools": ["graphql-codegen"], "package_managers": ["npm"]
+    },
+    {
+      "id": "yaml", "name": "YAML", "family": "configuration", "aliases": ["yml"],
+      "extensions": [".yaml", ".yml"], "filenames": [], "manifests": [], "tools": ["yq"], "package_managers": []
+    },
+    {
+      "id": "json", "name": "JSON", "family": "data", "aliases": ["json-data"],
+      "extensions": [".json", ".jsonc", ".json5"], "filenames": [], "manifests": [], "tools": ["jq"], "package_managers": []
+    },
+    {
+      "id": "toml", "name": "TOML", "family": "configuration", "aliases": ["toml-config"],
+      "extensions": [".toml"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "xml", "name": "XML", "family": "markup", "aliases": ["extensible-markup-language"],
+      "extensions": [".xml", ".xsd", ".dtd"], "filenames": [], "manifests": [], "tools": ["xmllint"], "package_managers": []
+    },
+    {
+      "id": "markdown", "name": "Markdown and MDX", "family": "markup", "aliases": ["md", "mdx"],
+      "extensions": [".md", ".mdx", ".markdown"], "filenames": [], "manifests": [], "tools": [], "package_managers": []
+    },
+    {
+      "id": "liquid", "name": "Liquid", "family": "template", "aliases": ["shopify-liquid"],
+      "extensions": [".liquid"], "filenames": [], "manifests": [], "tools": ["shopify"], "package_managers": []
+    },
+    {
+      "id": "jinja", "name": "Jinja", "family": "template", "aliases": ["jinja2"],
+      "extensions": [".jinja", ".jinja2", ".j2"], "filenames": [], "manifests": [], "tools": [], "package_managers": ["pip"]
+    },
+    {
+      "id": "handlebars", "name": "Handlebars and Mustache", "family": "template", "aliases": ["hbs", "mustache"],
+      "extensions": [".hbs", ".handlebars", ".mustache"], "filenames": [], "manifests": [], "tools": [], "package_managers": ["npm"]
+    },
+    {
+      "id": "vue", "name": "Vue single-file components", "family": "web", "aliases": ["vuejs"],
+      "extensions": [".vue"], "filenames": [], "manifests": ["vue.config.js"], "tools": ["node"], "package_managers": ["npm", "pnpm", "yarn"]
+    },
+    {
+      "id": "svelte", "name": "Svelte", "family": "web", "aliases": ["sveltekit"],
+      "extensions": [".svelte"], "filenames": [], "manifests": ["svelte.config.js"], "tools": ["node"], "package_managers": ["npm", "pnpm", "yarn"]
+    },
+    {
+      "id": "razor", "name": "Razor", "family": "web", "aliases": ["blazor-razor"],
+      "extensions": [".razor", ".cshtml", ".vbhtml"], "filenames": [], "manifests": [],
+      "tools": ["dotnet"], "package_managers": ["nuget"]
+    },
+    {
+      "id": "awk", "name": "AWK", "family": "shell", "aliases": ["gawk", "mawk"],
+      "extensions": [".awk"], "filenames": [], "manifests": [], "tools": ["awk", "gawk"], "package_managers": []
+    },
+    {
+      "id": "verilog", "name": "Verilog and SystemVerilog", "family": "hardware", "aliases": ["systemverilog", "sv"],
+      "extensions": [".v", ".vlog", ".vh", ".sv", ".svh"], "filenames": [], "manifests": [],
+      "tools": ["iverilog", "verilator"], "package_managers": []
+    },
+    {
+      "id": "vhdl", "name": "VHDL", "family": "hardware", "aliases": ["vhsic-hardware-description-language"],
+      "extensions": [".vhd", ".vhdl"], "filenames": [], "manifests": [], "tools": ["ghdl"], "package_managers": []
+    },
+    {
+      "id": "robot-framework", "name": "Robot Framework", "family": "testing", "aliases": ["robot"],
+      "extensions": [".robot", ".resource"], "filenames": [], "manifests": [], "tools": ["robot"], "package_managers": ["pip"]
+    },
+    {
+      "id": "astro", "name": "Astro components", "family": "web", "aliases": ["astrojs"],
+      "extensions": [".astro"], "filenames": [], "manifests": ["astro.config.js", "astro.config.mjs", "astro.config.ts"],
+      "tools": ["node"], "package_managers": ["npm", "pnpm", "yarn", "bun"]
+    },
+    {
+      "id": "qml", "name": "QML and Qt Quick", "family": "ui", "aliases": ["qt-quick", "qt-qml"],
+      "extensions": [".qml", ".qmltypes"], "filenames": ["qmldir"], "manifests": [],
+      "tools": ["qml", "qmlscene"], "package_managers": ["conan", "vcpkg"]
+    },
+    {
+      "id": "haxe", "name": "Haxe", "family": "general-purpose", "aliases": ["haxe-lang"],
+      "extensions": [".hx"], "filenames": [], "manifests": ["haxelib.json"],
+      "tools": ["haxe", "haxelib"], "package_managers": ["haxelib"]
+    },
+    {
+      "id": "processing", "name": "Processing", "family": "visual", "aliases": ["processing-lang"],
+      "extensions": [".pde"], "filenames": [], "manifests": [],
+      "tools": ["processing"], "package_managers": []
+    },
+    {
+      "id": "vyper", "name": "Vyper", "family": "blockchain", "aliases": ["vyper-ethereum"],
+      "extensions": [".vy"], "filenames": [], "manifests": ["vyproject.toml"],
+      "tools": ["vyper"], "package_managers": ["pip"]
+    },
+    {
+      "id": "cairo", "name": "Cairo", "family": "blockchain", "aliases": ["cairo-lang", "starknet-cairo"],
+      "extensions": [".cairo"], "filenames": [], "manifests": ["Scarb.toml"],
+      "tools": ["scarb", "cairo-run"], "package_managers": ["scarb"]
+    },
+    {
+      "id": "lean", "name": "Lean", "family": "theorem-proving", "aliases": ["lean4"],
+      "extensions": [".lean"], "filenames": ["lean-toolchain"], "manifests": ["lakefile.lean", "lake-manifest.json"],
+      "tools": ["lean", "lake"], "package_managers": ["lake", "elan"]
+    },
+    {
+      "id": "idris", "name": "Idris", "family": "functional", "aliases": ["idris2"],
+      "extensions": [".idr", ".lidr", ".ipkg"], "filenames": [], "manifests": [],
+      "tools": ["idris2"], "package_managers": ["pack"]
+    },
+    {
+      "id": "agda", "name": "Agda", "family": "theorem-proving", "aliases": ["agda-lang"],
+      "extensions": [".agda", ".lagda", ".lagda.md"], "filenames": [], "manifests": [],
+      "tools": ["agda"], "package_managers": []
+    },
+    {
+      "id": "gleam", "name": "Gleam", "family": "functional", "aliases": ["gleam-lang"],
+      "extensions": [".gleam"], "filenames": [], "manifests": ["gleam.toml"],
+      "tools": ["gleam"], "package_managers": ["hex"]
+    },
+    {
+      "id": "ballerina", "name": "Ballerina", "family": "integration", "aliases": ["ballerina-lang"],
+      "extensions": [".bal"], "filenames": [], "manifests": ["Ballerina.toml", "Dependencies.toml"],
+      "tools": ["bal"], "package_managers": ["central"]
+    },
+    {
+      "id": "pkl", "name": "Pkl", "family": "configuration", "aliases": ["apple-pkl"],
+      "extensions": [".pkl"], "filenames": [], "manifests": ["PklProject"],
+      "tools": ["pkl"], "package_managers": ["pkl-project"]
+    },
+    {
+      "id": "kusto", "name": "Kusto Query Language", "family": "data", "aliases": ["kql", "kusto-query-language"],
+      "extensions": [".kql"], "filenames": [], "manifests": [],
+      "tools": [], "package_managers": []
+    },
+    {
+      "id": "xslt", "name": "XSLT", "family": "markup", "aliases": ["xsl", "xslt-transform"],
+      "extensions": [".xsl", ".xslt"], "filenames": [], "manifests": [],
+      "tools": ["xsltproc"], "package_managers": []
+    },
+    {
+      "id": "gherkin", "name": "Gherkin", "family": "testing", "aliases": ["cucumber"],
+      "extensions": [".feature"], "filenames": [], "manifests": [], "tools": ["cucumber"], "package_managers": []
+    }
+  ]
+}
+

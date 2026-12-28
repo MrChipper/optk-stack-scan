@@ -1,0 +1,1170 @@
+{
+  "schema": 1,
+  "platforms": [
+    {
+      "id": "general",
+      "name": "General systems",
+      "category": "core",
+      "summary": "Portable operating-system, network, source-control, and incident diagnostics.",
+      "aliases": [
+        "system",
+        "systems",
+        "portable"
+      ],
+      "tools": [
+        "git",
+        "python"
+      ],
+      "credential_env": [],
+      "markers": []
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud, Firebase, and Workspace",
+      "category": "cloud",
+      "summary": "Google Cloud, Firebase, Workspace, OAuth, and Google Play service ecosystems.",
+      "aliases": [
+        "gcp",
+        "google-cloud",
+        "firebase",
+        "google-workspace",
+        "workspace-admin"
+      ],
+      "tools": [
+        "gcloud",
+        "firebase",
+        "bq"
+      ],
+      "credential_env": [],
+      "markers": [
+        "firebase.json",
+        ".firebaserc",
+        "app.yaml",
+        "cloudbuild.yaml",
+        "google-services.json",
+        "GoogleService-Info.plist"
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple, macOS, iOS, and Xcode",
+      "category": "operating-system",
+      "summary": "Apple development, signing, Simulator, App Store, macOS, iOS, iPadOS, and visionOS.",
+      "aliases": [
+        "mac",
+        "macos",
+        "osx",
+        "ios",
+        "iphone",
+        "ipad",
+        "ipados",
+        "watchos",
+        "tvos",
+        "visionos",
+        "xcode",
+        "app-store"
+      ],
+      "tools": [
+        "xcodebuild",
+        "xcrun",
+        "swift",
+        "pod"
+      ],
+      "credential_env": [],
+      "markers": [
+        "*.xcodeproj",
+        "*.xcworkspace",
+        "project.pbxproj",
+        "Info.plist",
+        "Podfile",
+        "Cartfile"
+      ]
+    },
+    {
+      "id": "android",
+      "name": "Android and Google Play",
+      "category": "operating-system",
+      "summary": "Android devices, SDK tooling, Gradle, signing, emulators, and Play release workflows.",
+      "aliases": [
+        "play",
+        "google-play",
+        "play-store",
+        "playstore",
+        "android-studio",
+        "aosp"
+      ],
+      "tools": [
+        "adb",
+        "java",
+        "gradle",
+        "sdkmanager"
+      ],
+      "credential_env": [],
+      "markers": [
+        "AndroidManifest.xml",
+        "build.gradle",
+        "build.gradle.kts",
+        "settings.gradle",
+        "settings.gradle.kts",
+        "gradlew"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "Web and browsers",
+      "category": "runtime",
+      "summary": "Browser, HTTP, DNS, TLS, frontend, edge, and web-application diagnostics.",
+      "aliases": [
+        "browser",
+        "browsers",
+        "http",
+        "https",
+        "frontend"
+      ],
+      "tools": [
+        "curl",
+        "openssl",
+        "node",
+        "npm"
+      ],
+      "credential_env": [],
+      "markers": [
+        "index.html",
+        "vite.config.*",
+        "webpack.config.*",
+        "next.config.*",
+        "nuxt.config.*",
+        "astro.config.*"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft, Windows, Azure, and Entra",
+      "category": "cloud",
+      "summary": "Windows, .NET, Azure, Entra ID, Microsoft 365, and PowerShell ecosystems.",
+      "aliases": [
+        "windows",
+        "win32",
+        "azure",
+        "entra",
+        "entra-id",
+        "office-365",
+        "m365",
+        "dotnet"
+      ],
+      "tools": [
+        "az",
+        "dotnet",
+        "pwsh",
+        "winget"
+      ],
+      "credential_env": [],
+      "markers": [
+        "*.sln",
+        "*.csproj",
+        "*.fsproj",
+        "global.json",
+        "azure-pipelines.yml",
+        "host.json"
+      ]
+    },
+    {
+      "id": "aws",
+      "name": "Amazon Web Services",
+      "category": "cloud",
+      "summary": "AWS identity, compute, storage, networking, serverless, and deployment ecosystems.",
+      "aliases": [
+        "amazon",
+        "amazon-web-services"
+      ],
+      "tools": [
+        "aws",
+        "sam",
+        "cdk"
+      ],
+      "credential_env": [],
+      "markers": [
+        "template.yaml",
+        "samconfig.toml",
+        "cdk.json",
+        ".aws-sam"
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "developer-platform",
+      "summary": "Git hosting, Actions, pull requests, releases, permissions, and repository operations.",
+      "aliases": [
+        "git",
+        "git-hub",
+        "github-actions"
+      ],
+      "tools": [
+        "git",
+        "gh"
+      ],
+      "credential_env": [],
+      "markers": [
+        ".github",
+        ".github/workflows/*.yml",
+        ".github/workflows/*.yaml",
+        "CODEOWNERS"
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "category": "operating-system",
+      "summary": "Linux distributions, packages, services, logs, permissions, filesystems, and networking.",
+      "aliases": [
+        "ubuntu",
+        "debian",
+        "fedora",
+        "red-hat",
+        "redhat",
+        "rhel",
+        "centos",
+        "arch-linux",
+        "suse"
+      ],
+      "tools": [
+        "uname",
+        "systemctl",
+        "journalctl"
+      ],
+      "credential_env": [],
+      "markers": [
+        "debian",
+        "debian/control",
+        "snapcraft.yaml",
+        "*.service",
+        "*.spec"
+      ]
+    },
+    {
+      "id": "containers",
+      "name": "Containers and Docker",
+      "category": "infrastructure",
+      "summary": "Docker, Podman, OCI images, Compose, build contexts, and container runtime behavior.",
+      "aliases": [
+        "container",
+        "docker",
+        "podman",
+        "oci-container"
+      ],
+      "tools": [
+        "docker",
+        "podman",
+        "buildah"
+      ],
+      "credential_env": [],
+      "markers": [
+        "Dockerfile",
+        "Dockerfile.*",
+        "Containerfile",
+        "docker-compose.yml",
+        "docker-compose.yaml",
+        "compose.yml",
+        "compose.yaml",
+        ".dockerignore"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes and Helm",
+      "category": "infrastructure",
+      "summary": "Kubernetes clusters, workloads, manifests, contexts, Helm, and GitOps delivery.",
+      "aliases": [
+        "k8s",
+        "helm",
+        "openshift"
+      ],
+      "tools": [
+        "kubectl",
+        "helm",
+        "kustomize"
+      ],
+      "credential_env": [],
+      "markers": [
+        "Chart.yaml",
+        "Chart.yml",
+        "kustomization.yaml",
+        "kustomization.yml",
+        "helmfile.yaml",
+        "helmfile.yml"
+      ]
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "category": "developer-platform",
+      "summary": "GitLab repositories, CI/CD, runners, packages, merge requests, and permissions.",
+      "aliases": [
+        "git-lab",
+        "gitlab-ci"
+      ],
+      "tools": [
+        "git",
+        "glab"
+      ],
+      "credential_env": [],
+      "markers": [
+        ".gitlab-ci.yml",
+        ".gitlab-ci.yaml"
+      ]
+    },
+    {
+      "id": "bitbucket",
+      "name": "Bitbucket",
+      "category": "developer-platform",
+      "summary": "Bitbucket repositories, Pipelines, workspaces, pull requests, and deployment variables.",
+      "aliases": [
+        "bit-bucket",
+        "bitbucket-pipelines"
+      ],
+      "tools": [
+        "git"
+      ],
+      "credential_env": [],
+      "markers": [
+        "bitbucket-pipelines.yml",
+        "bitbucket-pipelines.yaml"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "cloud",
+      "summary": "Cloudflare DNS, CDN, Workers, Pages, R2, D1, routing, and edge security.",
+      "aliases": [
+        "cloud-flare",
+        "workers",
+        "cloudflare-workers"
+      ],
+      "tools": [
+        "wrangler"
+      ],
+      "credential_env": [],
+      "markers": [
+        "wrangler.toml",
+        "wrangler.json",
+        "wrangler.jsonc",
+        "_worker.js"
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "cloud",
+      "summary": "Vercel projects, builds, functions, previews, routing, domains, and environment variables.",
+      "aliases": [
+        "zeit"
+      ],
+      "tools": [
+        "vercel"
+      ],
+      "credential_env": [],
+      "markers": [
+        "vercel.json",
+        ".vercel"
+      ]
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "category": "cloud",
+      "summary": "Netlify builds, deploys, functions, redirects, forms, domains, and edge features.",
+      "aliases": [
+        "netlify-platform"
+      ],
+      "tools": [
+        "netlify"
+      ],
+      "credential_env": [],
+      "markers": [
+        "netlify.toml",
+        ".netlify",
+        "_redirects"
+      ]
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "data-platform",
+      "summary": "Supabase Postgres, Auth, Storage, Realtime, Edge Functions, migrations, and local development.",
+      "aliases": [
+        "supa-base"
+      ],
+      "tools": [
+        "supabase"
+      ],
+      "credential_env": [],
+      "markers": [
+        "supabase",
+        "supabase/config.toml",
+        "supabase/migrations/*.sql"
+      ]
+    },
+    {
+      "id": "database",
+      "name": "Databases and data stores",
+      "category": "data-platform",
+      "summary": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Redis, schema, migration, and connection diagnostics.",
+      "aliases": [
+        "databases",
+        "postgres",
+        "postgresql",
+        "mysql",
+        "mariadb",
+        "sqlite",
+        "redis",
+        "sql-server"
+      ],
+      "tools": [
+        "psql",
+        "mysql",
+        "sqlite3",
+        "redis-cli"
+      ],
+      "credential_env": [],
+      "markers": [
+        "migrations",
+        "schema.sql",
+        "prisma/schema.prisma",
+        "alembic.ini",
+        "flyway.conf"
+      ]
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Cloud and Database",
+      "category": "cloud",
+      "summary": "Oracle Cloud Infrastructure, Oracle Database, Functions, identity, and deployment tooling.",
+      "aliases": [
+        "oracle-cloud",
+        "oci",
+        "oracle-database"
+      ],
+      "tools": [
+        "oci",
+        "sqlplus"
+      ],
+      "credential_env": [],
+      "markers": [
+        "func.yaml",
+        "oci-build-run-spec.yaml"
+      ]
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Cloud",
+      "category": "cloud",
+      "summary": "IBM Cloud resources, Kubernetes, Code Engine, Cloud Foundry, IAM, and deployment tooling.",
+      "aliases": [
+        "ibm-cloud",
+        "bluemix"
+      ],
+      "tools": [
+        "ibmcloud"
+      ],
+      "credential_env": [],
+      "markers": [
+        ".bluemix",
+        "ibmcloud.yaml"
+      ]
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba Cloud",
+      "category": "cloud",
+      "summary": "Alibaba Cloud compute, storage, networking, identity, and Serverless Devs projects.",
+      "aliases": [
+        "alibaba-cloud",
+        "aliyun"
+      ],
+      "tools": [
+        "aliyun",
+        "s"
+      ],
+      "credential_env": [],
+      "markers": [
+        "s.yaml",
+        "s.yml"
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "category": "cloud",
+      "summary": "DigitalOcean Apps, Droplets, Kubernetes, networking, databases, and container registry.",
+      "aliases": [
+        "digital-ocean"
+      ],
+      "tools": [
+        "doctl"
+      ],
+      "credential_env": [],
+      "markers": [
+        "do-app.yaml",
+        ".do"
+      ]
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "category": "cloud",
+      "summary": "Heroku apps, dynos, buildpacks, add-ons, releases, config vars, and pipelines.",
+      "aliases": [
+        "heroku-platform"
+      ],
+      "tools": [
+        "heroku"
+      ],
+      "credential_env": [],
+      "markers": [
+        "Procfile",
+        "app.json"
+      ]
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "category": "business-platform",
+      "summary": "Salesforce metadata, Apex, Lightning, org authentication, packages, and deployments.",
+      "aliases": [
+        "sfdc",
+        "force-com"
+      ],
+      "tools": [
+        "sf"
+      ],
+      "credential_env": [],
+      "markers": [
+        "sfdx-project.json",
+        "force-app"
+      ]
+    },
+    {
+      "id": "chromeos",
+      "name": "ChromeOS and ChromiumOS",
+      "category": "operating-system",
+      "summary": "ChromeOS, ChromiumOS, Linux development environments, Android support, and extension projects.",
+      "aliases": [
+        "chrome-os",
+        "chromebook",
+        "chromiumos"
+      ],
+      "tools": [
+        "adb",
+        "cros_sdk"
+      ],
+      "credential_env": [],
+      "markers": [
+        "chromiumos",
+        "cros"
+      ]
+    },
+    {
+      "id": "freebsd",
+      "name": "FreeBSD",
+      "category": "operating-system",
+      "summary": "FreeBSD packages, ports, services, jails, filesystems, and network diagnostics.",
+      "aliases": [
+        "bsd",
+        "free-bsd"
+      ],
+      "tools": [
+        "pkg",
+        "service",
+        "jls"
+      ],
+      "credential_env": [],
+      "markers": [
+        "pkg-plist",
+        "pkg-descr"
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "Infrastructure as Code",
+      "category": "infrastructure",
+      "summary": "Terraform, OpenTofu, Pulumi, state, providers, plans, modules, and drift diagnostics.",
+      "aliases": [
+        "iac",
+        "infrastructure-as-code",
+        "opentofu",
+        "pulumi"
+      ],
+      "tools": [
+        "terraform",
+        "tofu",
+        "pulumi"
+      ],
+      "credential_env": [],
+      "markers": [
+        "*.tf",
+        "*.tfvars",
+        ".terraform.lock.hcl",
+        "Pulumi.yaml",
+        "Pulumi.yml"
+      ]
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "category": "developer-platform",
+      "summary": "Jenkins controllers, agents, declarative pipelines, credentials bindings, and build diagnostics.",
+      "aliases": [
+        "jenkins-ci"
+      ],
+      "tools": [
+        "java"
+      ],
+      "credential_env": [],
+      "markers": [
+        "Jenkinsfile",
+        "Jenkinsfile.*"
+      ]
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "category": "game-engine",
+      "summary": "Unity projects, editor versions, packages, assets, platform builds, and C# runtime behavior.",
+      "aliases": [
+        "unity3d",
+        "unity-engine"
+      ],
+      "tools": [
+        "Unity",
+        "unity-editor"
+      ],
+      "credential_env": [],
+      "markers": [
+        "Assets",
+        "ProjectSettings",
+        "Packages/manifest.json"
+      ]
+    },
+    {
+      "id": "unreal",
+      "name": "Unreal Engine",
+      "category": "game-engine",
+      "summary": "Unreal Engine projects, plugins, C++ modules, Blueprints, cooking, packaging, and platform builds.",
+      "aliases": [
+        "unreal-engine",
+        "ue",
+        "ue5"
+      ],
+      "tools": [
+        "UnrealEditor",
+        "RunUAT"
+      ],
+      "credential_env": [],
+      "markers": [
+        "*.uproject",
+        "*.uplugin"
+      ]
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "category": "web-platform",
+      "summary": "WordPress core, themes, plugins, PHP runtime, database, caching, and deployment diagnostics.",
+      "aliases": [
+        "wp",
+        "word-press"
+      ],
+      "tools": [
+        "wp",
+        "php",
+        "composer"
+      ],
+      "credential_env": [],
+      "markers": [
+        "wp-config.php",
+        "wp-content",
+        "wp-includes"
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "category": "business-platform",
+      "summary": "Shopify apps, themes, Liquid templates, extensions, authentication, and deployment tooling.",
+      "aliases": [
+        "shopify-platform"
+      ],
+      "tools": [
+        "shopify"
+      ],
+      "credential_env": [],
+      "markers": [
+        "shopify.app.toml",
+        "shopify.theme.toml",
+        ".shopify"
+      ]
+    },
+    {
+      "id": "cross-platform-mobile",
+      "name": "Cross-platform mobile",
+      "category": "runtime",
+      "summary": "Flutter, React Native, Expo, .NET MAUI, Capacitor, and other shared-code mobile projects.",
+      "aliases": [
+        "flutter",
+        "react-native",
+        "expo",
+        "maui",
+        "capacitor"
+      ],
+      "tools": [
+        "flutter",
+        "dart",
+        "npx",
+        "dotnet"
+      ],
+      "credential_env": [],
+      "markers": [
+        ".metadata",
+        "android/app/src/main/AndroidManifest.xml",
+        "ios/Runner/Info.plist",
+        "react-native.config.js",
+        "metro.config.js",
+        "expo.json",
+        "capacitor.config.*"
+      ]
+    },
+    {
+      "id": "serverless",
+      "name": "Serverless and functions",
+      "category": "infrastructure",
+      "summary": "Portable function projects, packaging, local emulation, triggers, deployment, and runtime limits.",
+      "aliases": [
+        "faas",
+        "functions",
+        "serverless-framework"
+      ],
+      "tools": [
+        "serverless",
+        "sam",
+        "func"
+      ],
+      "credential_env": [],
+      "markers": [
+        "serverless.yml",
+        "serverless.yaml",
+        "function.json"
+      ]
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian developer platform",
+      "category": "business-platform",
+      "summary": "Atlassian Forge, Connect, Jira, Confluence, manifests, permissions, and deployment diagnostics.",
+      "aliases": [
+        "jira",
+        "confluence",
+        "forge"
+      ],
+      "tools": [
+        "forge"
+      ],
+      "credential_env": [],
+      "markers": [
+        "atlassian-connect.json"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API and platform",
+      "category": "ai-platform",
+      "summary": "OpenAI API projects, models, structured outputs, tool calls, rate limits, and production integrations.",
+      "aliases": [
+        "openai-api",
+        "chatgpt-api",
+        "openai-platform"
+      ],
+      "tools": [
+        "openai"
+      ],
+      "credential_env": [],
+      "markers": [
+        "openai.yaml",
+        "openai.yml",
+        ".openai"
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta, Facebook, Instagram, and Threads",
+      "category": "social-platform",
+      "summary": "Meta application review, OAuth, Graph API, Instagram, Facebook Pages, webhooks, and Threads integrations.",
+      "aliases": [
+        "facebook",
+        "instagram",
+        "threads",
+        "meta-platform"
+      ],
+      "tools": [],
+      "credential_env": [],
+      "markers": [
+        "facebook-app.json",
+        "meta-app.json"
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord developer platform",
+      "category": "communications-platform",
+      "summary": "Discord bots, applications, interactions, OAuth, gateway events, permissions, and webhooks.",
+      "aliases": [
+        "discord-api",
+        "discord-bot"
+      ],
+      "tools": [],
+      "credential_env": [],
+      "markers": [
+        "discord.config.json",
+        "discord.config.*"
+      ]
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch developer platform",
+      "category": "creator-platform",
+      "summary": "Twitch OAuth, Helix API, EventSub, chat bots, extensions, streams, and webhook delivery.",
+      "aliases": [
+        "twitch-api",
+        "twitch-dev"
+      ],
+      "tools": [
+        "twitch"
+      ],
+      "credential_env": [],
+      "markers": [
+        "twitch.config.json"
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok developer platform",
+      "category": "creator-platform",
+      "summary": "TikTok Login Kit, Content Posting, webhooks, application review, scopes, and creator integrations.",
+      "aliases": [
+        "tik-tok",
+        "tiktok-api",
+        "tiktok-dev"
+      ],
+      "tools": [],
+      "credential_env": [],
+      "markers": [
+        "tiktok.config.json"
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe payments platform",
+      "category": "payments-platform",
+      "summary": "Stripe payments, Checkout, Connect, subscriptions, webhooks, API versions, and idempotency.",
+      "aliases": [
+        "stripe-api",
+        "stripe-payments"
+      ],
+      "tools": [
+        "stripe"
+      ],
+      "credential_env": [],
+      "markers": [
+        "stripe.config.json",
+        ".stripe"
+      ]
+    },
+    {
+      "id": "slack",
+      "name": "Slack developer platform",
+      "category": "communications-platform",
+      "summary": "Slack apps, OAuth, Socket Mode, Events API, slash commands, scopes, and interactive payloads.",
+      "aliases": [
+        "slack-api",
+        "slack-app"
+      ],
+      "tools": [
+        "slack"
+      ],
+      "credential_env": [],
+      "markers": [
+        "slack-manifest.json",
+        ".slack"
+      ]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB and Atlas",
+      "category": "data-platform",
+      "summary": "MongoDB servers, Atlas, drivers, replica sets, indexes, aggregation, connections, and migrations.",
+      "aliases": [
+        "mongo",
+        "mongodb-atlas",
+        "atlas-db"
+      ],
+      "tools": [
+        "mongosh",
+        "mongod"
+      ],
+      "credential_env": [],
+      "markers": [
+        "mongod.conf",
+        "atlas.yaml",
+        "atlas.hcl"
+      ]
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake data platform",
+      "category": "data-platform",
+      "summary": "Snowflake warehouses, roles, network policy, SQL, connectors, Snowpark, and data pipelines.",
+      "aliases": [
+        "snowflake-db",
+        "snowflake-data"
+      ],
+      "tools": [
+        "snow",
+        "snowsql"
+      ],
+      "credential_env": [],
+      "markers": [
+        "snowflake.yml",
+        "snowflake.yaml"
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks data and AI platform",
+      "category": "data-platform",
+      "summary": "Databricks workspaces, clusters, jobs, notebooks, Unity Catalog, bundles, and Spark workloads.",
+      "aliases": [
+        "data-bricks",
+        "databricks-platform"
+      ],
+      "tools": [
+        "databricks"
+      ],
+      "credential_env": [],
+      "markers": [
+        "databricks.yml",
+        "databricks.yaml",
+        "*.dbc"
+      ]
+    },
+    {
+      "id": "elastic",
+      "name": "Elastic Stack",
+      "category": "data-platform",
+      "summary": "Elasticsearch, Kibana, Logstash, Beats, mappings, shards, ingestion, search, and cluster health.",
+      "aliases": [
+        "elasticsearch",
+        "elk",
+        "elastic-stack",
+        "kibana"
+      ],
+      "tools": [
+        "elasticsearch",
+        "elastic-agent"
+      ],
+      "credential_env": [],
+      "markers": [
+        "elasticsearch.yml",
+        "filebeat.yml",
+        "logstash.conf"
+      ]
+    },
+    {
+      "id": "kafka",
+      "name": "Apache Kafka and streaming",
+      "category": "messaging-platform",
+      "summary": "Kafka brokers, clients, topics, consumer groups, schemas, partitions, delivery, and streaming pipelines.",
+      "aliases": [
+        "apache-kafka",
+        "event-streaming"
+      ],
+      "tools": [
+        "kafka-topics",
+        "kcat"
+      ],
+      "credential_env": [],
+      "markers": [
+        "kafka*.properties",
+        "schema-registry.properties"
+      ]
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "category": "messaging-platform",
+      "summary": "RabbitMQ exchanges, queues, bindings, acknowledgements, dead letters, clustering, and delivery behavior.",
+      "aliases": [
+        "rabbit-mq",
+        "amqp"
+      ],
+      "tools": [
+        "rabbitmqctl"
+      ],
+      "credential_env": [],
+      "markers": [
+        "rabbitmq.conf",
+        "rabbitmq-definitions.json"
+      ]
+    },
+    {
+      "id": "railway",
+      "name": "Railway cloud platform",
+      "category": "cloud",
+      "summary": "Railway services, builds, deployments, variables, domains, databases, and runtime health.",
+      "aliases": [
+        "railway-app",
+        "railway-cloud"
+      ],
+      "tools": [
+        "railway"
+      ],
+      "credential_env": [],
+      "markers": [
+        "railway.toml",
+        "railway.json"
+      ]
+    },
+    {
+      "id": "render",
+      "name": "Render cloud platform",
+      "category": "cloud",
+      "summary": "Render blueprints, services, builds, deployments, workers, databases, domains, and health checks.",
+      "aliases": [
+        "render-com",
+        "render-cloud"
+      ],
+      "tools": [],
+      "credential_env": [],
+      "markers": [
+        "render.yaml",
+        "render.yml"
+      ]
+    },
+    {
+      "id": "flyio",
+      "name": "Fly.io cloud platform",
+      "category": "cloud",
+      "summary": "Fly.io applications, Machines, volumes, regions, networking, deployments, and health checks.",
+      "aliases": [
+        "fly",
+        "fly-io",
+        "fly.io"
+      ],
+      "tools": [
+        "flyctl"
+      ],
+      "credential_env": [],
+      "markers": [
+        "fly.toml"
+      ]
+    },
+    {
+      "id": "fastly",
+      "name": "Fastly edge cloud",
+      "category": "cloud",
+      "summary": "Fastly CDN, Compute, VCL, origins, cache behavior, TLS, services, and edge delivery.",
+      "aliases": [
+        "fastly-cdn",
+        "fastly-edge"
+      ],
+      "tools": [
+        "fastly"
+      ],
+      "credential_env": [],
+      "markers": [
+        "fastly.toml",
+        "fastly.yaml"
+      ]
+    },
+    {
+      "id": "akamai",
+      "name": "Akamai connected cloud and edge",
+      "category": "cloud",
+      "summary": "Akamai property delivery, DNS, edge workers, origins, caching, certificates, and activation.",
+      "aliases": [
+        "akamai-edge",
+        "akamai-cdn"
+      ],
+      "tools": [
+        "akamai"
+      ],
+      "credential_env": [],
+      "markers": [
+        ".edgerc",
+        "akamai.yaml"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face platform",
+      "category": "ai-platform",
+      "summary": "Hugging Face Hub, models, datasets, Spaces, inference endpoints, gated assets, and local caches.",
+      "aliases": [
+        "hugging-face",
+        "hf-hub",
+        "huggingface-hub"
+      ],
+      "tools": [
+        "hf",
+        "huggingface-cli"
+      ],
+      "credential_env": [],
+      "markers": [
+        "huggingface.yml",
+        "space.yaml"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA compute platform",
+      "category": "hardware-platform",
+      "summary": "NVIDIA GPUs, drivers, CUDA, containers, runtime compatibility, memory, and accelerated workloads.",
+      "aliases": [
+        "cuda-platform",
+        "nvidia-gpu",
+        "gpu-compute"
+      ],
+      "tools": [
+        "nvidia-smi",
+        "nvcc"
+      ],
+      "credential_env": [],
+      "markers": [
+        "*.cubin",
+        "*.ptx"
+      ]
+    },
+    {
+      "id": "raspberry-pi",
+      "name": "Raspberry Pi and Pico",
+      "category": "hardware-platform",
+      "summary": "Raspberry Pi OS, boot, GPIO, cameras, networking, Pico SDK, firmware, and embedded builds.",
+      "aliases": [
+        "raspberrypi",
+        "rpi",
+        "raspi",
+        "pico"
+      ],
+      "tools": [
+        "raspi-config",
+        "rpicam-hello"
+      ],
+      "credential_env": [],
+      "markers": [
+        "pico_sdk_import.cmake",
+        "pico_sdk_init.cmake"
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optk-stack-scan"
+version = "0.1.0"
+description = "Offline, names-only project stack detection"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+authors = [{name = "MrChipper"}]
+
+[project.scripts]
+optk-stack-scan = "optk_stack_scan.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+optk_stack_scan = ["data/*.json"]
+
